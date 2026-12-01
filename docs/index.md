@@ -10,6 +10,7 @@
 - **There are two ways to bring AI in**, and both are useful: an organisation's own AI assistant working *with* CiviCRM, and CiviCRM calling an AI model *itself*. [More](two-directions.md)
 - **WordPress and Drupal have both done both**, and they've settled on similar patterns: shared foundations first, features optional, one registry of capabilities serving both directions. [More](wordpress-and-drupal.md)
 - **CiviCRM can apply the same patterns** as a small set of building blocks, delivered as extensions first: one tool registry, a secure connection for outside assistants, one AI provider setting, and shared safety rules. [More](path-forward.md)
+- **Organisations need to be able to find it.** Most will meet CiviCRM through the AI assistant they already use, so the pieces need to reach them there: skills, AI assistants' directories, and hosted CiviCRM. [More](reaching-organisations.md)
 - **AI stays optional, and organisations bring their own model.** CiviCRM never picks an AI vendor or pays for anyone's AI, and a site that wants no AI changes nothing.
 
 ## How the pieces fit
@@ -66,6 +67,12 @@ flowchart LR
     ---
 
     One tool registry for both directions, CMS-neutral foundations, shared safety rules, and how to organise the work.
+
+-   :material-bullhorn-outline:{ .lg .middle } **[Reaching organisations](reaching-organisations.md)**
+
+    ---
+
+    Skills, AI assistants' directories and hosting: how organisations find these capabilities through the AI they already use.
 
 -   :material-puzzle-outline:{ .lg .middle } **[What AI could do in CiviCRM](capabilities.md)**
 

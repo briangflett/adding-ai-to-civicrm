@@ -39,17 +39,20 @@ flowchart LR
 
 ## In scope
 
-| Area | Today | Later (proposed) | Capability |
+| Area | In release 1.0 (December 2026) | Later (proposed) | Capability |
 |---|---|---|---|
-| **MCP endpoint and sign-in** | Inside CiviCRM, OAuth 2.1, WordPress sites | More CMSs (Drupal, Backdrop, Standalone) and more AI clients | [C1](capabilities.md) |
+| **MCP endpoint and sign-in** | Inside CiviCRM, OAuth 2.1, on WordPress and Standalone; Claude and ChatGPT as AI clients | Drupal and Backdrop; any AI client without a code change | [C1](capabilities.md) |
 | **Acting as the signed-in person** | Every call runs with their permissions | — | C1 |
-| **Generic read tools** | APIv4 and SearchKit, read-only | Smaller, better-described tools that use fewer tokens | [C2](capabilities.md) |
+| **Generic read tools** | Two read-only tools on APIv4 and SearchKit | Better-described tools that are right first time more often | [C2](capabilities.md) |
 | **Tool registry** | Other extensions add tools through an event | The same registry used by assistants inside CiviCRM, not only by MCP | [C3](capabilities.md) |
 | **Changes** | None: read-only | A **preview-and-confirm framework** every write tool uses, opt-in per site | [C4](capabilities.md) |
-| **Privacy controls** | Permissions, ACLs, row limits | Per-person profiles; "safe for AI" fields that also limit filtering | [C14](capabilities.md) |
+| **Privacy controls** | Permission profiles: who may connect, which tools they get, which kinds of field reach the AI company; privacy-first defaults | "Safe for AI" fields that also limit filtering | [C14](capabilities.md) |
 | **Call log** | One row per call, refused calls included | — | C1 |
-| **Administration** | Allowlist, limits, revoke all tokens | Admin screens, so no command line is needed | — |
-| **Expert hand-off** | — | A standard way for any tool to say "this needs an implementer" | [C11](capabilities.md) |
+| **Administration** | Admin screens in the CiviCRM menu: settings, profiles, a setup checklist and the call log | — | — |
+| **Skills** | — | How-to and setup guidance an AI assistant loads when it needs it: first in a public plugin, later served by the extension so it can describe the site's own setup | [C10](capabilities.md) |
+| **Expert hand-off** | — | A standard way for any tool or skill to say "this needs an implementer" | [C11](capabilities.md) |
+
+What ships, and when, is tracked on the extension's [roadmap](https://lab.civicrm.org/extensions/civicrm_mcp/-/blob/main/docs/roadmap.md).
 
 ## Out of scope, and where it belongs instead
 
@@ -62,7 +65,7 @@ flowchart LR
 | **API-key access for outside servers** | Other MCP servers already offer it; civicrm_mcp is the signed-in, per-person option | Existing external MCP servers ([related work](related-work.md)) |
 | **A blanket permission bypass** | The design rests on the AI acting as the person asking | — (narrow, reviewable exceptions only) |
 | **Long-running background AI work** | PHP's request cycle can't host long agent loops | An external worker ([C12](capabilities.md)) |
-| **Help before CiviCRM is installed** | There is no site yet | A knowledge service on civicrm.org ([C10](capabilities.md)) |
+| **Help before CiviCRM is installed** | There is no site yet | A public CiviCRM skills plugin built from CiviCRM's documentation ([C10](capabilities.md), [reaching organisations](reaching-organisations.md)) |
 
 ## Open questions
 

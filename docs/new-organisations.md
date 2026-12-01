@@ -22,7 +22,7 @@ flowchart LR
 | **Day one** | "How do I record a donation?" | Answer from the docs and the organisation's own configuration | [C2, C10](capabilities.md) | Training |
 | **Growing** | "We need online payments and tax receipts." | Explain the options and their trade-offs, and recommend expert help | [C11](capabilities.md) | Payments, receipting, integrations |
 
-The first two stages need **no CiviCRM installed at all**, so they depend on a knowledge service over CiviCRM's documentation and directories, most likely on civicrm.org, rather than on an extension.
+The first two stages need **no CiviCRM installed at all**, so they can't come from an extension. Skills can carry them instead: guidance built from CiviCRM's own documentation, published as a plugin that any organisation's AI assistant can load. [Reaching organisations](reaching-organisations.md) explains how.
 
 ## What has to be true
 
