@@ -72,7 +72,7 @@ flowchart LR
     S4 --> S5
 ```
 
-Connecting outside assistants comes first because it needs no AI vendor, key or bill inside CiviCRM. Assistants inside CiviCRM follow, reusing the same tools. Every piece starts as an extension: **"extensions first, core when ready"**.
+Connecting outside assistants comes first because it needs no AI vendor, key or bill inside CiviCRM. Assistants inside CiviCRM follow, reusing the same tools. Every piece starts as an extension: **"extensions first, core when ready"**. Building them is half the work; [reaching organisations](reaching-organisations.md) is the other half.
 
 ## How the work could be organised
 
