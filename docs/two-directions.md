@@ -1,6 +1,6 @@
 # Two ways to bring AI in
 
-There are two quite different ways to bring AI and a CRM together. Drupal's AI Initiative calls them **"outside AI"** and **"inside AI"** and runs them as two workstreams; WordPress supports both through one shared registry. [Lessons from both](wordpress-and-drupal.md).
+There are two quite different ways to bring AI and a CRM together. Drupal's AI Initiative calls them **"outside AI"** and **"inside AI"** and runs them as two workstreams; WordPress supports both through one shared registry. [Lessons from both](wordpress-and-drupal.md). A third route, [a model run for the CiviCRM community](#a-third-route-a-model-run-for-the-community), could serve either.
 
 ```mermaid
 flowchart LR
@@ -49,3 +49,26 @@ flowchart TB
     classDef hub fill:#e0f2f1,stroke:#00897b,stroke-width:2px,color:#004d40
     class R hub
 ```
+
+## Where the effort goes first
+
+More and more people start their working day in their AI assistant, and reach their email, calendar and CRM through it. Used that way, CiviCRM becomes partly **"headless"**: the assistant is the screen, and CiviCRM is the trusted system of record underneath, with its data, rules and community-built features. Commercial CRMs are adding AI inside their own screens partly to hold on to their users' attention; an open-source project has no such reason.
+
+So the first direction comes first, and gets most of the effort. The second still matters for staff without an AI account and for AI built into particular screens, but how much organisations will want it, once their own assistant can reach CiviCRM, is an open question.
+
+## A third route: a model run for the community
+
+Some organisations want AI but don't want to send their data to a large AI company, and don't have the skills or budget to run a model of their own. For them, one more route has been suggested: **a model run on behalf of the CiviCRM community**, using an open model (for example one served by [Ollama](https://ollama.com)), vetted and maintained by people the community trusts, and offered for a modest monthly fee.
+
+```mermaid
+flowchart LR
+    U(["Organisation"]) --> X["Their AI assistant,<br/>or a CiviCRM screen"]
+    X --> C("CiviCRM")
+    X -- "chooses" --> M1["A big AI company's model"]
+    X -- "chooses" --> M2["Their own local model"]
+    X -- "chooses" --> M3["A model run for the<br/>CiviCRM community"]
+```
+
+- **It isn't a third direction.** It's a third *choice of model*, and it could serve both directions: as the assistant an organisation talks to, or as the model behind buttons inside CiviCRM.
+- **It stays a choice.** Organisations would still bring their own model if they prefer; this would be one more option, never a requirement.
+- **It's an idea, not a plan.** Whether to offer it, who would run it and on what terms is for the Core Team and CiviCRM LLC to decide. It would sit naturally alongside a hosted service such as [Spark](reaching-organisations.md#spark-as-an-on-ramp).

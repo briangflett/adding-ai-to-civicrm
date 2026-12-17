@@ -31,4 +31,4 @@ The first two stages need **no CiviCRM installed at all**, so they can't come fr
 - **The AI is honest about fit.** Steering an organisation into CiviCRM when it would be better served elsewhere costs everyone.
 - **Implementers are part of the path.** The journey should hand an organisation to an implementer when it's ready.
 
-Hosted offerings such as [CiviCRM Spark](https://civicrm.com/spark/) already remove the hosting step for small organisations; how AI capabilities might be offered there is CiviCRM LLC's decision.
+Hosted offerings such as [CiviCRM Spark](https://civicrm.com/spark/) already remove the hosting step for small organisations. With civicrm_mcp added, the organisation's own assistant could also carry it through setting up, bringing its data in and, when it outgrows Spark, moving to a partner: [Spark as an on-ramp](reaching-organisations.md#spark-as-an-on-ramp). How AI capabilities might be offered there is CiviCRM LLC's decision.

@@ -6,7 +6,7 @@ People across the CiviCRM community are already building AI capabilities. This l
 
     | Project | Who | What it does | Stage |
     |---|---|---|---|
-    | [civicrm_mcp](https://lab.civicrm.org/extensions/civicrm_mcp) | Community extension | MCP served from inside CiviCRM, with OAuth 2.1 sign-in, per-person permissions and a call log | Alpha, read-only |
+    | [civicrm_mcp](https://lab.civicrm.org/extensions/civicrm_mcp) | Community extension | MCP served from inside CiviCRM, with OAuth 2.1 sign-in, per-person permissions, privacy profiles and a call log | Version 1.0 released December 2026; read-only |
     | [civi-mcp](https://github.com/yo61/civi-mcp), [civicrm-mcp](https://github.com/YogiAdhik/civicrm-mcp), [civicrm_mcp_python](https://github.com/Stewie23/civicrm_mcp_python) and others | Individuals | Separate programs that connect AI assistants to CiviCRM's API; the Python one strips personal data before it reaches the AI | Early versions |
     | [n8n CiviCRM nodes](https://www.npmjs.com/package/@ixiam/n8n-nodes-civicrm) | iXiam | Workflow automation that AI agents can use to reach CiviCRM | Released |
 

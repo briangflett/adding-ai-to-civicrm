@@ -7,11 +7,12 @@
 
 ## In brief
 
-- **There are two ways to bring AI in**, and both are useful: an organisation's own AI assistant working *with* CiviCRM, and CiviCRM calling an AI model *itself*. [More](two-directions.md)
+- **There are two ways to bring AI in**, and both are useful: an organisation's own AI assistant working *with* CiviCRM, and CiviCRM calling an AI model *itself*. The first comes first, because more and more people reach their systems through their assistant. A third route, a model run for the CiviCRM community, could serve organisations that want neither big tech nor a model of their own. [More](two-directions.md)
 - **WordPress and Drupal have both done both**, and they've settled on similar patterns: shared foundations first, features optional, one registry of capabilities serving both directions. [More](wordpress-and-drupal.md)
 - **CiviCRM can apply the same patterns** as a small set of building blocks, delivered as extensions first: one tool registry, a secure connection for outside assistants, one AI provider setting, and shared safety rules. [More](path-forward.md)
 - **Organisations need to be able to find it.** Most will meet CiviCRM through the AI assistant they already use, so the pieces need to reach them there: skills, AI assistants' directories, and hosted CiviCRM. [More](reaching-organisations.md)
 - **AI stays optional, and organisations bring their own model.** CiviCRM never picks an AI vendor or pays for anyone's AI, and a site that wants no AI changes nothing.
+- **Extensions first, core when ready.** This is CiviCRM's long-standing LExIM practice ("Leap by Extension, Iterate by Month"): new capabilities prove themselves as optional extensions before anything is considered for core. [More](path-forward.md#order-of-work)
 
 ## How the pieces fit
 

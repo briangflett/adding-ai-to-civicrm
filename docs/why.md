@@ -10,7 +10,7 @@ Some organisations want no AI near their data, for reasons of policy, privacy, t
 
 - **Nothing changes unless you install it.** Every AI capability lives in an optional extension. A site without them works exactly as it does today.
 - **Turned on, everything is controlled.** Which people, which data and which AI service is up to the organisation.
-- **Bring your own model.** CiviCRM doesn't choose an AI vendor, hold anyone's AI key in core, or pay for anyone's AI usage.
+- **Bring your own model.** CiviCRM doesn't choose an AI vendor, hold anyone's AI key in core, or pay for anyone's AI usage. If a [model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community) is ever offered, it would be one more choice, never a requirement.
 
 ## Why now
 
@@ -32,7 +32,7 @@ CiviCRM's depth is its strength: contributions and receipting, memberships, even
 
 -   :material-key-outline: **Bring your own model**
 
-    CiviCRM provides capabilities. The organisation chooses the AI.
+    CiviCRM provides capabilities. The organisation chooses the AI, from a big provider, its own local model, or a model run for the community.
 
 -   :material-account-lock-outline: **The AI acts as you**
 

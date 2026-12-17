@@ -60,6 +60,7 @@ For features where CiviCRM calls a model itself: one place for the provider, mod
 - **Spending limits** per site and per user, as Drupal's AI Metering does.
 - **A log of every AI call**, like the gateway's call log.
 - Later, optional adapters could reuse a key already entered in WordPress's Connectors screen or Drupal's Key module, so a site doesn't enter it twice.
+- Local models, and a [model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community) if one is offered, are simply more providers to choose from.
 
 ## Order of work
 
@@ -72,7 +73,9 @@ flowchart LR
     S4 --> S5
 ```
 
-Connecting outside assistants comes first because it needs no AI vendor, key or bill inside CiviCRM. Assistants inside CiviCRM follow, reusing the same tools. Every piece starts as an extension: **"extensions first, core when ready"**. Building them is half the work; [reaching organisations](reaching-organisations.md) is the other half.
+Connecting outside assistants comes first because it needs no AI vendor, key or bill inside CiviCRM, and because more and more people [reach their systems through their own assistant](two-directions.md#where-the-effort-goes-first). Assistants inside CiviCRM follow, reusing the same tools. Building them is half the work; [reaching organisations](reaching-organisations.md) is the other half.
+
+Every piece starts as an extension: **"extensions first, core when ready"**. This is how CiviCRM already grows. Under [LExIM](https://civicrm.org/blog/colemanw/why-search-kit-actually-future-everything) ("Leap by Extension, Iterate by Month"), major features start as optional extensions, improve with each monthly release, and move into core only once they are stable and widely adopted, if they ever do. An extension that becomes the usual way to connect AI assistants doesn't need to join core to be useful, but building each piece so that it *could* keeps that option open.
 
 ## How the work could be organised
 
@@ -80,6 +83,7 @@ Connecting outside assistants comes first because it needs no AI vendor, key or 
 - **Two areas with named people**, as Drupal does: outside assistants, and AI inside CiviCRM.
 - **Linked to, but separate from,** the community's [discussion of an AI contribution policy](https://lab.civicrm.org/dev/core/-/work_items/6796), which is about how code is written rather than what the product does.
 - **No single organisation owns AI for CiviCRM**, a principle partners have already stated.
+- **Open, regular working sessions.** civicrm_mcp's maintainers already meet monthly: each call has a public issue holding its agenda and decisions, and a release follows each call. Anyone can follow the [development board](https://lab.civicrm.org/extensions/civicrm_mcp/-/boards), comment on a call's issue whether or not they attended, or join. The same pattern could serve the other building blocks.
 
 ## Questions for discussion
 

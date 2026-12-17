@@ -36,7 +36,7 @@ flowchart LR
 
 1. **An AI assistant that supports MCP** (Model Context Protocol, the open standard for connecting assistants to systems), such as Claude or ChatGPT; or, for AI inside CiviCRM, an API key from the provider you choose.
 2. **The relevant extensions**, installed and configured by an administrator.
-3. **A decision about data**: which AI services may see your CiviCRM data, and under what terms. An AI-use policy helps. If no outside service is acceptable, a locally run model is an option.
+3. **A decision about data**: which AI services may see your CiviCRM data, and under what terms. An AI-use policy helps. If no outside service is acceptable, a locally run model is an option, as would be [a model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community), if one is offered.
 
 ## Where experts come in
 
