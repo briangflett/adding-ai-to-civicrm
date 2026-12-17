@@ -49,7 +49,8 @@ flowchart LR
 | **Privacy controls** | Permission profiles: who may connect, which tools they get, which kinds of field reach the AI company; privacy-first defaults | "Safe for AI" fields that also limit filtering | [C14](capabilities.md) |
 | **Call log** | One row per call, refused calls included | — | C1 |
 | **Administration** | Admin screens in the CiviCRM menu: settings, profiles, a setup checklist and the call log | — | — |
-| **Skills** | — | How-to and setup guidance an AI assistant loads when it needs it: first in a public plugin, later served by the extension so it can describe the site's own setup | [C10](capabilities.md) |
+| **Setup questions** | Setup can be read through the generic tools, but the tools are aimed at questions about data | Equally good at "how is this site set up, and how should we set it up for X?", so a new site with little data, for example [on Spark](reaching-organisations.md#spark-as-an-on-ramp), can be configured with an assistant's help ([#33](https://lab.civicrm.org/extensions/civicrm_mcp/-/work_items/33)) | [C5](capabilities.md), [C10](capabilities.md) |
+| **Skills** | — | How-to and setup guidance an AI assistant loads when it needs it: first in a public plugin, later served by the extension so it can describe the site's own setup ([#17](https://lab.civicrm.org/extensions/civicrm_mcp/-/issues/17)); docs skills that help any assistant navigate CiviCRM's documentation, with or without the extension ([#32](https://lab.civicrm.org/extensions/civicrm_mcp/-/work_items/32)) | [C10](capabilities.md) |
 | **Expert hand-off** | — | A standard way for any tool or skill to say "this needs an implementer" | [C11](capabilities.md) |
 
 What ships, and when, is tracked on the extension's [roadmap](https://lab.civicrm.org/extensions/civicrm_mcp/-/blob/main/docs/roadmap.md).
@@ -65,11 +66,12 @@ What ships, and when, is tracked on the extension's [roadmap](https://lab.civicr
 | **API-key access for outside servers** | Other MCP servers already offer it; civicrm_mcp is the signed-in, per-person option | Existing external MCP servers ([related work](related-work.md)) |
 | **A blanket permission bypass** | The design rests on the AI acting as the person asking | — (narrow, reviewable exceptions only) |
 | **Long-running background AI work** | PHP's request cycle can't host long agent loops | An external worker ([C12](capabilities.md)) |
-| **Help before CiviCRM is installed** | There is no site yet | A public CiviCRM skills plugin built from CiviCRM's documentation ([C10](capabilities.md), [reaching organisations](reaching-organisations.md)) |
+| **Help before CiviCRM is installed** | There is no site yet | A public CiviCRM skills plugin built from CiviCRM's documentation ([C10](capabilities.md), [reaching organisations](reaching-organisations.md)). The docs skills are being written in civicrm_mcp's project but are meant to work without the extension |
+| **Hosting a model** | Bring your own model | The organisation's AI service, its own local model, or a [trusted AI hosted by the CiviCRM project](two-directions.md#2-a-trusted-ai-hosted-by-the-civicrm-project) if one is offered, which would connect through the same gateway |
 
 ## Open questions
 
-- Should the tool registry eventually move out of civicrm_mcp, into its own extension or into core ("core when ready"), once assistants inside CiviCRM use it too?
+- Should the tool registry eventually move out of civicrm_mcp, into its own extension or into core ("core when ready", following CiviCRM's [LExIM](path-forward.md#order-of-work) practice), once assistants inside CiviCRM use it too?
 - Which write tools come first, once the preview framework exists?
 - Should "safe for AI" field markings be a CiviCRM-wide setting that every AI extension honours, rather than civicrm_mcp's alone?
 

@@ -8,7 +8,7 @@ CiviCRM runs inside WordPress and Drupal for most of its users, and both project
 
 -   :material-numeric-1-circle-outline: **Support both directions**
 
-    Both let outside assistants work with the site *and* let the site call AI itself. Neither chose one. [Two ways to bring AI in](two-directions.md)
+    Both let outside assistants work with the site *and* let the site call AI itself. Neither chose one. [Three ways to bring AI in](two-directions.md)
 
 -   :material-numeric-2-circle-outline: **One registry, two directions**
 

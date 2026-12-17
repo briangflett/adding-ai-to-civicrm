@@ -1,6 +1,6 @@
 # What AI could do in CiviCRM
 
-Fifteen capabilities, who they help and how they could be provided. **"Your AI"** marks capabilities used by an outside assistant; **"In CiviCRM"** marks ones where CiviCRM calls a model itself ([the two directions](two-directions.md)).
+Fifteen capabilities, who they help and how they could be provided. **"Your AI"** marks capabilities used by an outside assistant, including a trusted AI hosted by the CiviCRM project; **"In CiviCRM"** marks ones where CiviCRM calls a model itself ([the three ways](two-directions.md)).
 
 | # | Capability | Direction | Who it helps most | How it could be provided | Who is working on it |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Fifteen capabilities, who they help and how they could be provided. **"Your AI"*
 | C7 | **Bring your data in** from spreadsheets or another CRM, with the AI mapping fields | Both | New organisations | An **import assistant**, using CiviCRM's existing import tools | Open, no owner yet |
 | C8 | **Search by meaning**, not just exact words, across notes and activities | Both | Existing users | A **semantic search** extension with an external index (MySQL can't hold one) | Open, no owner yet |
 | C9 | **Data quality**: duplicates, gaps, inconsistencies | Both | Existing users | A data-quality pack using CiviCRM's dedupe rules | Open, no owner yet |
-| C10 | **Help before you've installed anything**: is CiviCRM right for us, which hosting, how to start | Your AI | New organisations | **Skills**: step-by-step guidance an organisation's own AI assistant loads when it needs it, built from CiviCRM's documentation and published as a public plugin. The Core Team's **DocBot** answers similar questions inside CiviCRM. [Reaching organisations](reaching-organisations.md) | civicrm_mcp ([skills](https://lab.civicrm.org/extensions/civicrm_mcp/-/issues/17)); DocBot (Core Team) |
+| C10 | **Help before you've installed anything**: is CiviCRM right for us, which hosting, how to start | Your AI | New organisations | **Skills**: step-by-step guidance an organisation's own AI assistant loads when it needs it, built from CiviCRM's documentation and published as a public plugin. The Core Team's **DocBot** answers similar questions inside CiviCRM. [Reaching organisations](reaching-organisations.md) | civicrm_mcp ([setup skills](https://lab.civicrm.org/extensions/civicrm_mcp/-/issues/17), [docs skills](https://lab.civicrm.org/extensions/civicrm_mcp/-/work_items/32)); DocBot (Core Team) |
 | C11 | **Knowing when to call an expert**, and pointing to the [partner directory](https://civicrm.com/partners/) | Both | Everyone | A shared convention every tool and skill follows | civicrm_mcp, as part of its skills |
 | C12 | **Background work**: scheduled or long-running AI tasks | In CiviCRM | Existing users | An **external worker**, because CiviCRM's request cycle can't run long agent loops | Open, no owner yet |
 | C13 | **AI inside CiviCRM's own screens**: a chat page, a "summarise" button | In CiviCRM | Staff without their own AI assistant | An **in-app assistant** extension, using the organisation's own model key and the same tools as C1 | Prototypes ([community work](related-work.md)) |
@@ -38,7 +38,7 @@ This page changes only when what is planned, or who owns it, changes. For where 
 | **AI background worker** | C12 | Gateway, provider layer | — |
 | **In-app assistant** | C13 | Provider layer; the gateway's tools | Prototypes: JMA's ai-connection, Kurund Jalmi's AI Assistant, Compucorp's CiviAI |
 | **AI provider layer** | C15 | — | Prototypes inside ai-connection and Kurund Jalmi's AI Assistant |
-| **CiviCRM skills** | C10, C11 | — for a public plugin; the gateway for skills served by a site | Planned in civicrm_mcp; DocBot covers part of C10 inside CiviCRM |
+| **CiviCRM skills** | C10, C11 | — for a public plugin; the gateway for skills served by a site | Under way in civicrm_mcp's project ([#17](https://lab.civicrm.org/extensions/civicrm_mcp/-/issues/17), [#32](https://lab.civicrm.org/extensions/civicrm_mcp/-/work_items/32)); DocBot covers part of C10 inside CiviCRM |
 
 ## The gateway's job
 
