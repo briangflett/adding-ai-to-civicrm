@@ -1,6 +1,6 @@
 # What AI could do in CiviCRM
 
-Fifteen capabilities, who they help and how they could be provided. **"Your AI"** marks capabilities used by an outside assistant; **"In CiviCRM"** marks ones where CiviCRM calls a model itself ([the two directions](two-directions.md)).
+Fifteen capabilities, who they help and how they could be provided. **"Your AI"** marks capabilities used by an outside assistant, including a trusted AI hosted by the CiviCRM project; **"In CiviCRM"** marks ones where CiviCRM calls a model itself ([the three ways](two-directions.md)).
 
 | # | Capability | Direction | Who it helps most | How it could be provided | Who is working on it |
 |---|---|---|---|---|---|

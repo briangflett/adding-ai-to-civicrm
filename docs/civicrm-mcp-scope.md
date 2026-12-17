@@ -67,7 +67,7 @@ What ships, and when, is tracked on the extension's [roadmap](https://lab.civicr
 | **A blanket permission bypass** | The design rests on the AI acting as the person asking | — (narrow, reviewable exceptions only) |
 | **Long-running background AI work** | PHP's request cycle can't host long agent loops | An external worker ([C12](capabilities.md)) |
 | **Help before CiviCRM is installed** | There is no site yet | A public CiviCRM skills plugin built from CiviCRM's documentation ([C10](capabilities.md), [reaching organisations](reaching-organisations.md)). The docs skills are being written in civicrm_mcp's project but are meant to work without the extension |
-| **Hosting a model** | Bring your own model | The organisation's AI service, its own local model, or a [model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community) if one is offered |
+| **Hosting a model** | Bring your own model | The organisation's AI service, its own local model, or a [trusted AI hosted by the CiviCRM project](two-directions.md#3-a-trusted-ai-hosted-by-the-civicrm-project) if one is offered, which would connect through the same gateway |
 
 ## Open questions
 

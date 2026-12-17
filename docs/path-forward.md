@@ -7,6 +7,7 @@ flowchart TB
     subgraph USE["Who uses the tools"]
         A["An organisation's own AI<br/>through the MCP gateway"]
         B["Assistants and buttons<br/>inside CiviCRM"]
+        H["A trusted AI hosted by<br/>the CiviCRM project"]
     end
     R["1 · One tool registry"]
     S["2 · Shared safety rules<br/>permissions · preview · 'safe for AI' fields · call log"]
@@ -14,6 +15,7 @@ flowchart TB
     P["4 · AI provider setting<br/>key · model · limits"]
     K["Tool packs from any extension"]
     A --- G --> R
+    H --- G
     B --> R
     B -.-> P
     K --> R
@@ -36,7 +38,7 @@ A tool such as "find my open cases" or "draft a SearchKit search" is registered 
 - for anything that changes data, a **preview the person confirms** before it's saved;
 - a flag saying whether it's offered to AI at all (private by default).
 
-Outside assistants reach the registry through the MCP gateway, and assistants inside CiviCRM use the same tools directly. Tool packs from any extension register into the same place and work in both directions with no extra effort. CiviCRM already has much of the raw material: APIv4 describes every entity and enforces permissions, and SearchKit displays can become tools without code.
+Outside assistants reach the registry through the MCP gateway, as would a [trusted AI hosted by the CiviCRM project](two-directions.md#3-a-trusted-ai-hosted-by-the-civicrm-project), and assistants inside CiviCRM use the same tools directly. Tool packs from any extension register into the same place and work in both directions with no extra effort. CiviCRM already has much of the raw material: APIv4 describes every entity and enforces permissions, and SearchKit displays can become tools without code.
 
 ## Shared safety rules
 
@@ -60,7 +62,7 @@ For features where CiviCRM calls a model itself: one place for the provider, mod
 - **Spending limits** per site and per user, as Drupal's AI Metering does.
 - **A log of every AI call**, like the gateway's call log.
 - Later, optional adapters could reuse a key already entered in WordPress's Connectors screen or Drupal's Key module, so a site doesn't enter it twice.
-- Local models, and a [model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community) if one is offered, are simply more providers to choose from.
+- Local models, and a [trusted AI hosted by the CiviCRM project](two-directions.md#3-a-trusted-ai-hosted-by-the-civicrm-project) if one is offered, are simply more providers to choose from.
 
 ## Order of work
 

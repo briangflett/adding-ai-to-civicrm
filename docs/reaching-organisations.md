@@ -64,7 +64,7 @@ flowchart LR
 
 - **Setting up:** with civicrm_mcp on Spark and the docs skills loaded, an organisation's assistant can see its current setup and the documentation together, ask what it wants to achieve, and recommend how to configure CiviCRM to do it.
 - **Moving on:** when it outgrows Spark, the same assistant can help it find a partner with the right skills in the [partner directory](https://civicrm.com/partners/), and carry its setup across. civicrm_mcp then simply points at the new site.
-- **Organisations without an AI subscription:** a [model run for the CiviCRM community](two-directions.md#a-third-route-a-model-run-for-the-community) could fill that gap later.
+- **Organisations without an AI subscription, or that won't use a large AI company:** a [trusted AI hosted by the CiviCRM project](two-directions.md#3-a-trusted-ai-hosted-by-the-civicrm-project) could fill that gap later.
 
 civicrm_mcp is tracking what it would need for this in [Adding civicrm_mcp to Spark](https://lab.civicrm.org/extensions/civicrm_mcp/-/work_items/33): chiefly, being as good at questions about setup and documentation as it is at questions about data. Whether to offer AI capabilities on Spark, and how, is CiviCRM LLC's decision.
 
