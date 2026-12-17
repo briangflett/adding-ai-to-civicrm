@@ -10,7 +10,7 @@ Some organisations want no AI near their data, for reasons of policy, privacy, t
 
 - **Nothing changes unless you install it.** Every AI capability lives in an optional extension. A site without them works exactly as it does today.
 - **Turned on, everything is controlled.** Which people, which data and which AI service is up to the organisation.
-- **Bring your own model.** CiviCRM doesn't choose an AI vendor, hold anyone's AI key in core, or pay for anyone's AI usage. If a [trusted AI hosted by the CiviCRM project](two-directions.md#3-a-trusted-ai-hosted-by-the-civicrm-project) is ever offered, it would be one more choice, never a requirement.
+- **Bring your own model.** CiviCRM doesn't choose an AI vendor, hold anyone's AI key in core, or pay for anyone's AI usage. If a [trusted AI hosted by the CiviCRM project](two-directions.md#2-a-trusted-ai-hosted-by-the-civicrm-project) is ever offered, it would be one more choice, never a requirement.
 
 ## Why now
 
